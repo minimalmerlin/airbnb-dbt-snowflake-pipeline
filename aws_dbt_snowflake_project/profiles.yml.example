@@ -1,0 +1,13 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      type: snowflake
+      account: <your_snowflake_account>       # e.g. abc12345.eu-central-1
+      user: <your_snowflake_user>
+      password: <your_snowflake_password>      # prefer env var: SNOWFLAKE_PASSWORD
+      database: AIRBNB
+      schema: dbt_schema
+      warehouse: COMPUTE_WH
+      role: ACCOUNTADMIN
+      threads: 1
+  target: dev
